@@ -1,47 +1,60 @@
-<<<<<<< HEAD
-# Swiggy Food Management System
+# EXPERIMENT 02 – SWIGGY FOOD MANAGEMENT SYSTEM
 
-## Experiment 02
+## AIM
+To develop a Django application to store and retrieve food details using Object Relational Mapping (ORM).
 
-### Project Description
-A Django-based food management system using Django ORM and Admin Panel.
+## DESIGN STEPS
 
-### Technologies Used
-- Python
-- Django
-- SQLite
+### STEP 1:
+Create a Django project.
 
-### Food Model Fields
-- Name
-- Category
-- Price
-- Quantity
+### STEP 2:
+Create a new app named ormapp.
 
-### Admin Panel
-Swiggy Food Management Admin Panel
-=======
-# Ex02 Django ORM Web Application
-# Date:
-# AIM
-To develop a Django application to store and retrieve data from a Swiggy/Zomato database using Object Relational Mapping(ORM).
+### STEP 3:
+Enter the code for models.py and admin.py.
 
-# DESIGN STEPS
-## STEP 1:
-Clone the problem from GitHub
+### STEP 4:
+Execute Django Admin and create food details.
 
-## STEP 2:
-Create a new app in Django project
+### STEP 5:
+View and manage food details using the Django Admin Panel.
 
-## STEP 3:
-Enter the code for admin.py and models.py
+## PROGRAM
 
-## STEP 4:
-Execute Django admin and create details for 10 Orders
+### 1. models.py
 
-# PROGRAM
-# OUTPUT
-Include the screenshot of your admin page.
+```python
+from django.db import models
 
-# RESULT
-Thus the program for creating a database using ORM hass been executed successfully
->>>>>>> 767743c70fd1f9d85d3569a5cde458031329789a
+class Food(models.Model):
+    name = models.CharField(max_length=100)
+    category = models.CharField(max_length=100)
+    price = models.DecimalField(max_digits=10, decimal_places=2)
+    quantity = models.IntegerField()
+
+    def __str__(self):
+        return self.name
+```
+
+### 2. admin.py
+
+```python
+from django.contrib import admin
+from .models import Food
+
+class FoodAdmin(admin.ModelAdmin):
+    list_display = ('name', 'category', 'price', 'quantity')
+
+admin.site.register(Food, FoodAdmin)
+admin.site.site_header = "Swiggy Food Management"
+admin.site.site_title = "Swiggy Admin"
+admin.site.index_title = "Welcome to Swiggy"
+```
+
+## OUTPUT
+
+![Swiggy Output](screenshots/output.png)
+
+## RESULT
+Thus, the Swiggy Food Management System was successfully created using Django ORM and the Admin Panel.
