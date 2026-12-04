@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Swiggy Food Management System
 
 ## Experiment 02
@@ -18,3 +19,29 @@ A Django-based food management system using Django ORM and Admin Panel.
 
 ### Admin Panel
 Swiggy Food Management Admin Panel
+=======
+# Ex02 Django ORM Web Application
+# Date:
+# AIM
+To develop a Django application to store and retrieve data from a Swiggy/Zomato database using Object Relational Mapping(ORM).
+
+# DESIGN STEPS
+## STEP 1:
+Clone the problem from GitHub
+
+## STEP 2:
+Create a new app in Django project
+
+## STEP 3:
+Enter the code for admin.py and models.py
+
+## STEP 4:
+Execute Django admin and create details for 10 Orders
+
+# PROGRAM
+# OUTPUT
+Include the screenshot of your admin page.
+
+# RESULT
+Thus the program for creating a database using ORM hass been executed successfully
+>>>>>>> 767743c70fd1f9d85d3569a5cde458031329789a
